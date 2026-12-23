@@ -16,7 +16,7 @@ In the *downloads* and *download details* layouts:
 
 ## Custom fields
 
-jDownloads custom fields can fill a parameter:
+jDownloads custom fields can fill a parameter. They only work when the code is placed in a jDownloads layout (*downloads* or *download details*) used for your downloads:
 
 ```
 {pdfviewer jdownloadsid={file_id} filename="{file_name}" page={jdfield 4}}

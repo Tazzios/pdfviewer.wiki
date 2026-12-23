@@ -12,8 +12,6 @@ Go to **System > Manage > Plugins**, open **Button - pdfviewer** and enable it. 
 
 Open an article, place the cursor where the PDF should appear, and choose **PDF viewer** in the editor's button menu.
 
-![PDF viewer in the button menu of the editor](https://raw.githubusercontent.com/Tazzios/pdfviewer/main/documentation/editor-button-menu.png)
-
 ## 3. Pick the file
 
 - **jDownloads file**: choose it from the list.

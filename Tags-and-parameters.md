@@ -4,7 +4,7 @@
 {pdfviewer file=/documents/file.pdf style=popup linktext="Read the manual"}
 ```
 
-Use double quotes around values that contain a space. A parameter in a tag overrules the [plugin setting](Settings).
+Use double quotes around values that contain a space. A parameter in a tag overrules the plugin setting.
 
 ## Source
 

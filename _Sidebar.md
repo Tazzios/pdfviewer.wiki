@@ -10,7 +10,5 @@
 - [Tags and parameters](Tags-and-parameters)
 - [Image viewer](Image-viewer)
 - [jDownloads](jDownloads)
-- [Settings](Settings)
 - [URL parameters and search](URL-parameters-and-search)
 - [Customizing PDF.js](Customizing)
-- [Development](https://github.com/Tazzios/pdfviewer#development)
