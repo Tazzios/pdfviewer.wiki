@@ -84,7 +84,7 @@ To show a preview for every PDF in jDownloads, put this in the *downloads* or *d
 
 See [jDownloads](jDownloads) for custom fields.
 
-## 6. Make PDFs findable
+### Make PDFs findable
 
 Joomla Smart Search does not read inside a PDF. Create a text field for the article or download and paste the text of the PDF into it. Visitors can then find it, and the viewer highlights their search word.
 
