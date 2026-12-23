@@ -1,12 +1,10 @@
 # Guide: editor button
 
-The editor button writes the `{pdfviewer}` line for you. Install the package first, see [Installation](Installation).
+The editor button writes the `{pdfviewer}` line for you. [Install](Installation) the extension first.
 
 ## 1. Set up the button
 
-Go to **System > Manage > Plugins**, open **Button - pdfviewer** and enable it. Here you choose what is preselected in the window: viewer, style and sizes.
-
-![Settings of the button plugin](https://raw.githubusercontent.com/Tazzios/pdfviewer/main/documentation/button-settings.png)
+Go to **System > Manage > Plugins** and open **Button - pdfviewer**. Here you choose what is preselected in the window: viewer, style and sizes.
 
 ## 2. Open the window
 

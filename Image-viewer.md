@@ -13,7 +13,7 @@
 
 ## Pages
 
-The first page is shown by default. `page=` can be a number, a list or ranges, at most 10 pages. Wrong input shows page 1. With more than one page there are Previous and Next buttons.
+The first page is shown by default. `page=` can be a number, a list or ranges, at most 10 pages (lists, ranges and the buttons: *next release, after 1.6.3*). Wrong input shows page 1. With more than one page there are Previous and Next buttons.
 
 | Parameter | Values | Note |
 |---|---|---|
