@@ -9,16 +9,16 @@
 ## Source
 
 - `jdownloadsid=`: only published files the visitor may see.
-- `file=` with a PDF on your own site (*next release, after 1.6.3*). The file is read from disk, so web server access restrictions on it do not apply. Links to other sites do not work.
+- `file=` with a PDF on your own site. The file is read from disk, so web server access restrictions on it do not apply. Links to other sites do not work.
 
 ## Pages
 
-The first page is shown by default. `page=` can be a number, a list or ranges, at most 10 pages (lists, ranges and the buttons: *next release, after 1.6.3*). Wrong input shows page 1. With more than one page there are Previous and Next buttons.
+The first page is shown by default. `page=` can be a number, a list or ranges, at most 10 pages. Wrong input shows page 1. With more than one page there are Previous and Next buttons.
 
 | Parameter | Values | Note |
 |---|---|---|
 | `navposition=` | `top` (default), `bottom`, `both` | Where the buttons are. |
-| `pagenumber=` | `count` (default), `pdfpage` | "Page 2 of 3" or the page number in the PDF. *Next release, after 1.6.3.* |
+| `pagenumber=` | `count` (default), `pdfpage` | "Page 2 of 3" or the page number in the PDF. |
 
 ## Size
 

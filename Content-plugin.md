@@ -13,7 +13,7 @@ Open the plugin **Content - pdfviewer**. You can leave everything as it is, or c
 - **Default linktext**: the text of the link for a popup or new window.
 - **Embed and popup size**: width and height.
 
-The [editor button](Editor-button) uses these settings too (*next release, after 1.6.3*).
+The [editor button](Editor-button) uses these settings too.
 
 ![Settings of the content plugin](https://raw.githubusercontent.com/Tazzios/pdfviewer/main/documentation/content-settings.png)
 
@@ -63,10 +63,10 @@ Use `viewer=pdfimage` to show only some pages, for example a cover or a price li
 {pdfviewer file=/images/file.pdf viewer=pdfimage page=1-2,5}
 ```
 
-- Without `page=` you see page 1. Showing more pages, at most 10, comes in the *next release, after 1.6.3*.
+- Without `page=` you see page 1. With `page=` you can show more pages, at most 10.
 - With more than one page, visitors get Previous and Next buttons. Move them with `navposition=top`, `bottom` or `both`.
-- The number between the buttons counts the shown pages ("Page 2 of 3"). With `pagenumber=pdfpage` it is the page number in the PDF. *Next release, after 1.6.3.*
-- The PDF must be on your own site or in jDownloads. Showing `file=` this way comes in the *next release, after 1.6.3*.
+- The number between the buttons counts the shown pages ("Page 2 of 3"). With `pagenumber=pdfpage` it is the page number in the PDF.
+- The PDF must be on your own site or in jDownloads.
 
 ![Pages shown as pictures with Previous and Next buttons](https://raw.githubusercontent.com/Tazzios/pdfviewer/main/documentation/result-pdfimage.png)
 
